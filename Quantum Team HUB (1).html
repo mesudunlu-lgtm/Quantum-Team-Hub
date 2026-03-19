@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Team Ultimate Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            margin: 0; 
+            background: #050505; 
+            color: white; 
+            font-family: 'Inter', sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh;
+            background: radial-gradient(circle at center, #111 0%, #000 100%);
+        }
+        
+        h1 { 
+            font-family: 'Orbitron', sans-serif; 
+            letter-spacing: 12px; 
+            font-size: 3rem; 
+            margin-bottom: 60px; 
+            text-transform: uppercase;
+            text-shadow: 0 0 20px rgba(255,255,255,0.2);
+            text-align: center;
+        }
+
+        .container { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 30px; 
+            width: 90%; 
+            max-width: 1200px;
+        }
+
+        .category { 
+            width: 300px; 
+            text-align: center;
+        }
+
+        .label { 
+            font-size: 0.75rem; 
+            color: #666; 
+            text-transform: uppercase; 
+            margin-bottom: 15px; 
+            font-family: 'Orbitron'; 
+            letter-spacing: 3px; 
+        }
+
+        .card { 
+            background: rgba(20,20,20,0.8); 
+            border: 2px solid #222; 
+            padding: 50px 20px; 
+            border-radius: 25px; 
+            text-decoration: none; 
+            color: white; 
+            display: block; 
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover { 
+            transform: translateY(-15px); 
+            border-color: #fff; 
+            box-shadow: 0 15px 40px rgba(255,255,255,0.1); 
+        }
+
+        .card h2 { 
+            margin: 0; 
+            font-family: 'Orbitron'; 
+            font-size: 1.4rem; 
+            transition: 0.3s;
+        }
+
+        /* Renk Efektleri */
+        .edu:hover { border-color: #4dabf7; box-shadow: 0 0 30px rgba(77, 171, 247, 0.3); }
+        .edu:hover h2 { color: #4dabf7; }
+
+        .ball:hover { border-color: #ff922b; box-shadow: 0 0 30px rgba(255, 146, 43, 0.3); }
+        .ball:hover h2 { color: #ff922b; }
+
+        .rooms:hover { border-color: #fa5252; box-shadow: 0 0 30px rgba(250, 82, 82, 0.3); }
+        .rooms:hover h2 { color: #fa5252; }
+
+        footer {
+            margin-top: 80px;
+            font-size: 0.8rem;
+            color: #333;
+            letter-spacing: 2px;
+            font-family: 'Orbitron';
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; letter-spacing: 5px; }
+            .card { padding: 30px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>QUANTUM TEAM</h1>
+
+    <div class="container">
+        <div class="category">
+            <div class="label">Eğitim</div>
+            <a href="https://quantum-edu-ai.github.io/quantum-edu-ai/" class="card edu" target="_blank">
+                <h2>Edu AI</h2>
+            </a>
+        </div>
+
+        <div class="category">
+            <div class="label">Eğlence</div>
+            <a href="https://mesudunlu-lgtm.github.io/Quantum-Ball/" class="card ball" target="_blank">
+                <h2>Quantumball</h2>
+            </a>
+        </div>
+
+        <div class="category">
+            <div class="label">Korku</div>
+            <a href="https://mesudunlu-lgtm.github.io/Quantum-Rooms/" class="card rooms" target="_blank">
+                <h2>Quantum Rooms</h2>
+            </a>
+        </div>
+    </div>
+
+    <footer>QUANTUM DEVELOPMENT &copy; 2026</footer>
+
+</body>
+</html>
